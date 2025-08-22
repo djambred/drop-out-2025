@@ -1,0 +1,301 @@
+student_id,gpa,attendance_rate,lms_logins_last_30d,assignments_missed,economic_stress,peer_engagement,stress_level,feedback_text,dropout_label
+S1000,3.25,0.77,16,2,0,0.34,0.7,Saya puas dengan dukungan kampus.,0
+S1001,2.93,0.79,23,5,0,0.92,0.43,Saya puas dengan dukungan kampus.,0
+S1002,3.32,0.92,23,1,2,0.37,0.78,Diskusi kelompoknya seru dan bermanfaat.,0
+S1003,3.76,0.91,16,3,1,0.77,0.66,Diskusi kelompoknya seru dan bermanfaat.,0
+S1004,2.88,0.85,21,2,0,0.73,1.0,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1005,2.88,0.86,19,3,1,0.55,0.31,Saya merasa terbantu dengan dosen dan materi.,0
+S1006,3.79,0.98,15,3,0,0.55,0.71,Saya merasa terbantu dengan dosen dan materi.,0
+S1007,3.38,0.79,20,3,0,0.23,0.25,Saya puas dengan dukungan kampus.,0
+S1008,2.77,0.9,28,0,1,0.67,0.1,Diskusi kelompoknya seru dan bermanfaat.,0
+S1009,3.27,0.83,23,3,0,0.72,0.0,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1010,2.77,0.83,21,2,0,0.38,0.63,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1011,2.77,0.96,19,1,2,0.57,0.55,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1012,3.12,0.93,28,2,2,0.61,0.38,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1013,2.04,0.93,19,3,1,0.72,0.06,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1014,2.14,0.98,26,0,1,0.6,0.33,Saya merasa terbantu dengan dosen dan materi.,0
+S1015,2.72,0.85,21,2,1,0.27,0.5,Saya merasa terbantu dengan dosen dan materi.,0
+S1016,2.49,0.92,10,0,0,0.49,0.7,Saya kewalahan dan sulit memahami materi.,1
+S1017,3.16,0.82,24,0,0,0.64,0.5,Diskusi kelompoknya seru dan bermanfaat.,0
+S1018,2.55,0.88,18,2,0,0.77,0.56,Saya puas dengan dukungan kampus.,0
+S1019,2.29,0.84,20,1,0,0.48,0.41,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1020,3.73,0.86,18,0,1,1.0,0.94,Diskusi kelompoknya seru dan bermanfaat.,0
+S1021,2.89,0.91,23,1,0,0.22,0.25,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1022,3.03,0.77,16,2,2,0.49,0.33,Saya merasa terbantu dengan dosen dan materi.,0
+S1023,2.29,1.0,14,3,2,0.58,0.38,Saya merasa sendirian dan tidak termotivasi.,1
+S1024,2.73,0.75,20,4,1,0.56,0.64,Saya kewalahan dan sulit memahami materi.,1
+S1025,3.06,0.73,27,2,1,0.35,0.24,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1026,2.42,0.97,21,2,2,0.69,0.53,Terlalu banyak tugas membuat stres.,1
+S1027,3.19,0.93,14,2,0,0.67,0.54,Saya puas dengan dukungan kampus.,0
+S1028,2.7,0.91,20,0,1,0.61,0.33,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1029,2.85,0.91,16,2,0,0.67,0.58,Saya merasa terbantu dengan dosen dan materi.,0
+S1030,2.7,0.85,16,3,1,0.52,0.25,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1031,3.93,0.76,21,1,0,0.28,0.22,Saya puas dengan dukungan kampus.,0
+S1032,2.99,0.86,24,6,2,0.46,0.52,Saya puas dengan dukungan kampus.,0
+S1033,2.47,0.78,20,1,2,0.63,0.09,Saya kewalahan dan sulit memahami materi.,1
+S1034,3.41,0.95,19,3,0,0.63,0.0,Diskusi kelompoknya seru dan bermanfaat.,0
+S1035,2.39,0.84,15,1,0,0.61,0.63,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1036,3.1,0.77,18,1,2,0.71,0.76,Saya puas dengan dukungan kampus.,0
+S1037,2.02,0.82,22,3,0,0.48,0.38,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1038,2.34,0.89,23,3,2,0.61,0.33,Terlalu banyak tugas membuat stres.,1
+S1039,3.1,0.79,16,3,1,0.71,0.75,Diskusi kelompoknya seru dan bermanfaat.,0
+S1040,3.37,0.77,24,1,0,0.58,0.21,Saya puas dengan dukungan kampus.,0
+S1041,3.09,0.87,22,6,0,0.35,0.16,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1042,2.94,0.87,13,0,0,0.41,0.68,Saya puas dengan dukungan kampus.,0
+S1043,2.85,0.8,25,1,1,0.77,0.5,Saya merasa terbantu dengan dosen dan materi.,0
+S1044,2.26,0.8,22,4,0,0.88,0.77,Saya kewalahan dan sulit memahami materi.,1
+S1045,2.64,0.87,17,0,1,0.84,0.0,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1046,2.77,0.71,16,5,0,0.65,0.15,Saya puas dengan dukungan kampus.,0
+S1047,3.53,0.71,15,2,1,0.36,0.5,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1048,3.17,0.78,19,1,2,0.6,0.6,Saya puas dengan dukungan kampus.,0
+S1049,2.12,0.83,25,0,2,0.91,0.71,"Ekonomi keluarga sedang berat, sulit fokus.",1
+S1050,3.16,0.88,17,0,0,0.72,0.54,Diskusi kelompoknya seru dan bermanfaat.,0
+S1051,2.81,1.0,21,4,1,0.56,0.54,Diskusi kelompoknya seru dan bermanfaat.,0
+S1052,2.66,0.94,22,2,1,0.73,0.4,Diskusi kelompoknya seru dan bermanfaat.,0
+S1053,3.31,0.83,21,2,1,0.35,0.9,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1054,3.52,0.85,24,1,2,0.46,0.22,Diskusi kelompoknya seru dan bermanfaat.,0
+S1055,3.47,0.75,26,0,0,0.38,0.59,Diskusi kelompoknya seru dan bermanfaat.,0
+S1056,2.58,0.85,19,2,0,0.69,0.25,Saya merasa terbantu dengan dosen dan materi.,0
+S1057,2.85,0.82,17,1,2,0.74,0.63,Saya puas dengan dukungan kampus.,0
+S1058,3.17,0.88,22,3,0,0.57,0.24,Saya puas dengan dukungan kampus.,0
+S1059,3.49,0.77,15,0,1,0.43,0.69,Diskusi kelompoknya seru dan bermanfaat.,0
+S1060,2.76,0.9,14,1,2,0.6,0.53,Saya puas dengan dukungan kampus.,0
+S1061,2.91,1.0,17,1,0,0.5,0.94,Saya merasa terbantu dengan dosen dan materi.,0
+S1062,2.45,0.84,22,4,2,0.44,0.43,Saya kewalahan dan sulit memahami materi.,1
+S1063,2.4,0.89,16,3,0,0.67,0.61,Saya merasa sendirian dan tidak termotivasi.,1
+S1064,3.41,0.92,26,2,1,0.45,0.31,Saya merasa terbantu dengan dosen dan materi.,0
+S1065,3.68,0.81,21,2,1,0.29,0.43,Saya puas dengan dukungan kampus.,0
+S1066,2.96,0.87,19,2,2,0.33,0.53,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1067,3.5,0.85,20,2,0,0.28,0.12,Saya puas dengan dukungan kampus.,0
+S1068,3.18,0.86,15,2,0,0.65,0.15,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1069,2.68,0.77,12,1,1,0.63,0.65,Diskusi kelompoknya seru dan bermanfaat.,0
+S1070,3.18,0.85,16,0,1,0.62,0.46,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1071,3.77,0.9,17,4,1,0.72,0.35,Saya merasa terbantu dengan dosen dan materi.,0
+S1072,2.98,1.0,23,0,0,0.84,0.32,Saya puas dengan dukungan kampus.,0
+S1073,3.78,0.95,21,3,0,0.48,0.33,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1074,1.69,1.0,23,1,0,0.68,0.53,Saya puas dengan dukungan kampus.,0
+S1075,3.41,0.77,21,2,1,0.28,0.61,Diskusi kelompoknya seru dan bermanfaat.,0
+S1076,3.04,0.94,20,2,0,0.88,0.0,Diskusi kelompoknya seru dan bermanfaat.,0
+S1077,2.85,0.87,18,5,0,0.35,0.85,Saya merasa terbantu dengan dosen dan materi.,0
+S1078,3.05,1.0,13,1,2,0.46,0.84,Diskusi kelompoknya seru dan bermanfaat.,0
+S1079,2.01,0.77,23,1,0,0.48,0.0,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1080,2.89,0.77,23,5,2,0.29,0.77,Diskusi kelompoknya seru dan bermanfaat.,0
+S1081,3.18,0.79,16,1,1,0.61,0.76,Saya merasa terbantu dengan dosen dan materi.,0
+S1082,3.74,0.64,24,1,1,0.64,0.5,Saya puas dengan dukungan kampus.,0
+S1083,2.74,0.8,17,3,0,0.56,0.18,Saya puas dengan dukungan kampus.,0
+S1084,2.6,0.77,18,0,0,0.29,0.75,Diskusi kelompoknya seru dan bermanfaat.,0
+S1085,2.75,0.87,28,1,1,1.0,0.44,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1086,3.46,0.88,30,0,1,0.71,0.64,Saya merasa terbantu dengan dosen dan materi.,0
+S1087,3.16,1.0,15,0,1,1.0,1.0,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1088,2.74,0.95,26,3,0,0.44,0.56,Saya merasa terbantu dengan dosen dan materi.,0
+S1089,3.26,0.79,24,3,1,0.79,0.27,Diskusi kelompoknya seru dan bermanfaat.,0
+S1090,3.05,0.76,16,1,1,0.76,0.42,Saya merasa terbantu dengan dosen dan materi.,0
+S1091,3.48,0.9,29,2,1,0.54,0.3,Saya merasa terbantu dengan dosen dan materi.,0
+S1092,2.65,0.72,15,0,1,0.88,0.61,Diskusi kelompoknya seru dan bermanfaat.,0
+S1093,2.84,1.0,27,0,1,0.52,0.3,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1094,2.8,0.97,23,4,1,0.53,0.38,Diskusi kelompoknya seru dan bermanfaat.,0
+S1095,2.27,0.8,29,1,0,0.0,0.18,Saya kewalahan dan sulit memahami materi.,1
+S1096,3.15,0.68,17,4,0,0.68,0.47,Saya merasa sendirian dan tidak termotivasi.,1
+S1097,3.13,0.99,16,4,0,0.33,0.54,Saya merasa terbantu dengan dosen dan materi.,0
+S1098,3.0,0.84,12,4,0,0.49,0.0,Diskusi kelompoknya seru dan bermanfaat.,0
+S1099,2.88,0.97,18,2,0,0.39,0.56,Saya puas dengan dukungan kampus.,0
+S1100,2.29,0.69,11,2,0,0.53,0.49,"Ekonomi keluarga sedang berat, sulit fokus.",1
+S1101,2.79,0.79,20,3,0,0.69,0.31,Diskusi kelompoknya seru dan bermanfaat.,0
+S1102,2.83,0.85,17,2,0,0.6,1.0,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1103,2.6,0.85,26,5,1,0.74,0.74,Saya merasa terbantu dengan dosen dan materi.,0
+S1104,2.92,0.8,16,5,2,0.85,0.23,Saya puas dengan dukungan kampus.,0
+S1105,3.2,0.91,26,1,0,0.53,0.71,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1106,3.94,0.74,26,2,2,0.5,0.81,Saya kewalahan dan sulit memahami materi.,1
+S1107,3.09,0.84,24,1,1,0.79,0.53,Saya puas dengan dukungan kampus.,0
+S1108,3.13,0.86,20,2,0,0.81,0.59,Saya puas dengan dukungan kampus.,0
+S1109,2.96,0.9,24,4,0,0.75,0.58,Diskusi kelompoknya seru dan bermanfaat.,0
+S1110,2.04,0.92,19,2,1,0.41,0.0,Saya merasa terbantu dengan dosen dan materi.,0
+S1111,2.99,0.74,16,4,1,0.68,0.45,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1112,3.03,0.7,18,1,1,0.62,0.44,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1113,4.0,0.98,17,3,0,0.81,0.86,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1114,2.9,0.88,9,2,0,0.49,0.58,Saya merasa terbantu dengan dosen dan materi.,0
+S1115,3.15,0.78,18,3,0,0.27,0.43,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1116,2.98,1.0,24,3,0,0.74,0.48,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1117,2.42,0.86,19,1,0,0.09,0.76,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1118,3.57,0.97,29,3,0,0.45,0.45,Diskusi kelompoknya seru dan bermanfaat.,0
+S1119,3.38,0.86,21,1,1,0.4,0.33,Diskusi kelompoknya seru dan bermanfaat.,0
+S1120,3.4,1.0,29,3,2,0.39,0.43,Saya merasa terbantu dengan dosen dan materi.,0
+S1121,2.55,1.0,21,4,0,0.45,0.74,Saya merasa terbantu dengan dosen dan materi.,0
+S1122,3.7,0.83,16,2,2,0.84,0.62,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1123,2.3,0.95,16,3,0,0.76,0.51,Diskusi kelompoknya seru dan bermanfaat.,0
+S1124,3.29,0.91,24,3,0,0.55,0.55,Saya puas dengan dukungan kampus.,0
+S1125,4.0,0.99,19,3,0,0.83,0.36,Saya puas dengan dukungan kampus.,0
+S1126,2.5,0.75,23,3,1,0.39,0.45,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1127,2.72,0.92,25,1,2,0.36,0.33,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1128,3.05,0.96,16,0,1,0.77,0.43,Diskusi kelompoknya seru dan bermanfaat.,0
+S1129,2.75,0.67,21,4,0,0.72,0.84,Saya merasa sendirian dan tidak termotivasi.,1
+S1130,2.22,0.73,13,1,1,0.51,0.23,Saya merasa sendirian dan tidak termotivasi.,1
+S1131,3.03,0.65,17,2,0,0.37,0.33,Saya merasa terbantu dengan dosen dan materi.,0
+S1132,2.47,0.82,22,1,2,0.89,0.19,Saya kewalahan dan sulit memahami materi.,1
+S1133,3.24,0.92,13,5,1,0.26,0.13,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1134,2.54,1.0,18,1,0,0.48,0.45,Saya merasa terbantu dengan dosen dan materi.,0
+S1135,3.77,0.86,23,2,1,0.65,0.35,Diskusi kelompoknya seru dan bermanfaat.,0
+S1136,2.61,1.0,12,2,1,0.96,0.94,Diskusi kelompoknya seru dan bermanfaat.,0
+S1137,2.84,0.71,22,1,0,0.68,0.43,Saya merasa terbantu dengan dosen dan materi.,0
+S1138,3.41,0.68,25,0,1,0.7,0.82,Saya puas dengan dukungan kampus.,0
+S1139,2.38,0.84,20,0,0,0.49,0.74,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1140,3.11,0.89,25,2,1,0.71,0.45,Saya puas dengan dukungan kampus.,0
+S1141,3.65,0.85,22,2,1,0.62,1.0,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1142,2.2,0.64,17,3,1,0.28,0.57,"Ekonomi keluarga sedang berat, sulit fokus.",1
+S1143,3.09,0.84,24,3,1,0.76,0.88,Saya merasa terbantu dengan dosen dan materi.,0
+S1144,3.13,0.72,23,0,1,0.79,0.85,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1145,3.39,0.92,22,3,0,0.76,0.6,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1146,2.38,0.89,15,1,1,0.61,0.69,Terlalu banyak tugas membuat stres.,1
+S1147,2.34,0.76,26,1,0,0.41,0.66,Diskusi kelompoknya seru dan bermanfaat.,0
+S1148,3.26,0.8,25,3,0,0.14,0.21,Diskusi kelompoknya seru dan bermanfaat.,0
+S1149,3.15,0.74,18,0,0,0.63,0.51,Saya puas dengan dukungan kampus.,0
+S1150,3.13,0.84,15,1,0,0.82,0.77,Saya merasa terbantu dengan dosen dan materi.,0
+S1151,3.17,0.95,25,2,1,0.8,0.88,Diskusi kelompoknya seru dan bermanfaat.,0
+S1152,2.66,0.75,22,2,0,0.76,0.32,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1153,3.12,0.9,22,1,1,0.59,0.63,Diskusi kelompoknya seru dan bermanfaat.,0
+S1154,3.15,0.8,24,1,0,0.82,0.54,Saya merasa terbantu dengan dosen dan materi.,0
+S1155,2.64,0.77,24,0,0,0.78,0.47,Diskusi kelompoknya seru dan bermanfaat.,0
+S1156,3.93,0.84,32,1,1,0.52,0.59,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1157,3.24,0.75,23,2,0,0.74,0.55,Saya puas dengan dukungan kampus.,0
+S1158,2.4,0.79,17,1,0,0.49,0.64,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1159,3.33,0.73,18,4,1,0.71,0.86,Saya kewalahan dan sulit memahami materi.,1
+S1160,2.51,1.0,23,1,0,0.34,0.7,Saya puas dengan dukungan kampus.,0
+S1161,3.39,0.85,24,3,1,0.36,0.58,Diskusi kelompoknya seru dan bermanfaat.,0
+S1162,3.58,0.78,20,1,0,0.81,0.97,Diskusi kelompoknya seru dan bermanfaat.,0
+S1163,2.59,0.87,22,3,0,0.79,0.78,Diskusi kelompoknya seru dan bermanfaat.,0
+S1164,3.48,0.84,19,0,1,0.73,0.48,Saya puas dengan dukungan kampus.,0
+S1165,3.21,0.83,15,1,0,0.62,0.2,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1166,3.41,0.91,23,2,0,0.12,0.25,Saya puas dengan dukungan kampus.,0
+S1167,3.95,0.93,12,1,0,0.59,0.73,Saya puas dengan dukungan kampus.,0
+S1168,2.88,0.8,22,2,0,0.69,0.34,Saya merasa terbantu dengan dosen dan materi.,0
+S1169,2.62,0.79,30,2,1,0.49,0.25,Saya puas dengan dukungan kampus.,0
+S1170,2.56,0.82,19,2,0,0.46,0.31,Diskusi kelompoknya seru dan bermanfaat.,0
+S1171,2.59,0.62,19,4,1,0.89,0.33,Terlalu banyak tugas membuat stres.,1
+S1172,2.96,0.7,19,2,2,0.59,0.71,Terlalu banyak tugas membuat stres.,1
+S1173,3.17,0.99,27,3,0,0.69,0.46,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1174,3.14,1.0,16,2,2,0.75,0.16,Diskusi kelompoknya seru dan bermanfaat.,0
+S1175,3.41,0.83,22,1,0,0.4,0.51,Diskusi kelompoknya seru dan bermanfaat.,0
+S1176,3.01,0.91,26,2,2,0.64,0.56,Diskusi kelompoknya seru dan bermanfaat.,0
+S1177,3.73,0.88,33,4,0,0.86,0.38,Diskusi kelompoknya seru dan bermanfaat.,0
+S1178,2.87,1.0,24,2,1,0.96,0.79,Diskusi kelompoknya seru dan bermanfaat.,0
+S1179,4.0,0.96,14,0,0,0.61,0.39,Saya puas dengan dukungan kampus.,0
+S1180,3.31,0.84,28,3,0,0.55,0.78,Diskusi kelompoknya seru dan bermanfaat.,0
+S1181,2.57,0.75,24,0,1,0.65,0.65,Diskusi kelompoknya seru dan bermanfaat.,0
+S1182,2.46,0.69,14,5,1,0.65,0.73,Saya merasa sendirian dan tidak termotivasi.,1
+S1183,3.24,0.87,22,2,0,0.88,0.23,Diskusi kelompoknya seru dan bermanfaat.,0
+S1184,2.89,0.77,16,3,0,0.4,0.52,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1185,3.36,0.71,11,2,1,0.54,0.49,Diskusi kelompoknya seru dan bermanfaat.,0
+S1186,3.24,0.79,17,5,1,0.38,0.14,Saya puas dengan dukungan kampus.,0
+S1187,2.96,0.74,17,2,2,0.4,0.78,"Ekonomi keluarga sedang berat, sulit fokus.",1
+S1188,2.58,1.0,18,2,1,0.68,0.3,Saya puas dengan dukungan kampus.,0
+S1189,2.24,0.94,21,1,2,0.76,0.35,Saya kewalahan dan sulit memahami materi.,1
+S1190,2.78,0.85,24,1,1,0.47,0.25,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1191,3.43,1.0,20,6,0,0.75,0.68,Diskusi kelompoknya seru dan bermanfaat.,0
+S1192,3.11,0.86,14,1,0,0.82,0.12,Saya merasa terbantu dengan dosen dan materi.,0
+S1193,2.38,0.76,22,2,1,0.99,0.65,Diskusi kelompoknya seru dan bermanfaat.,0
+S1194,3.09,1.0,21,0,1,0.61,0.76,Saya merasa terbantu dengan dosen dan materi.,0
+S1195,3.19,0.9,18,4,0,0.47,0.63,Saya merasa terbantu dengan dosen dan materi.,0
+S1196,2.56,0.75,13,2,0,0.4,0.68,Saya puas dengan dukungan kampus.,0
+S1197,3.08,0.83,7,3,2,0.38,0.69,Saya puas dengan dukungan kampus.,0
+S1198,3.03,0.76,19,3,1,0.85,0.26,Saya merasa terbantu dengan dosen dan materi.,0
+S1199,2.43,0.71,21,3,0,0.3,0.86,"Ekonomi keluarga sedang berat, sulit fokus.",1
+S1200,3.18,0.94,24,2,0,0.84,0.38,Saya merasa terbantu dengan dosen dan materi.,0
+S1201,3.28,1.0,15,1,0,0.43,0.48,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1202,3.54,0.71,22,2,0,0.46,0.42,Saya puas dengan dukungan kampus.,0
+S1203,3.53,0.91,23,3,0,0.57,0.62,Saya puas dengan dukungan kampus.,0
+S1204,2.31,0.78,18,3,0,0.46,0.37,Saya puas dengan dukungan kampus.,0
+S1205,2.53,0.8,21,3,1,0.79,0.52,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1206,3.26,0.79,19,2,0,0.96,0.19,Saya merasa terbantu dengan dosen dan materi.,0
+S1207,3.26,0.76,20,3,1,0.47,0.79,Diskusi kelompoknya seru dan bermanfaat.,0
+S1208,3.26,0.85,12,2,2,0.51,0.67,Saya puas dengan dukungan kampus.,0
+S1209,4.0,0.77,16,0,0,0.57,0.43,Saya merasa terbantu dengan dosen dan materi.,0
+S1210,3.29,0.88,26,4,1,0.71,0.38,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1211,3.57,0.84,15,3,0,0.57,0.66,Diskusi kelompoknya seru dan bermanfaat.,0
+S1212,3.48,0.83,22,2,2,0.88,0.32,Saya puas dengan dukungan kampus.,0
+S1213,3.33,0.76,21,3,0,0.83,0.53,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1214,2.84,0.79,16,2,1,0.36,0.79,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1215,3.38,0.93,12,1,1,0.7,0.3,Diskusi kelompoknya seru dan bermanfaat.,0
+S1216,2.61,0.9,17,4,0,0.9,0.59,Saya merasa terbantu dengan dosen dan materi.,0
+S1217,2.88,0.75,23,3,0,0.5,0.58,Saya puas dengan dukungan kampus.,0
+S1218,2.76,0.86,18,4,1,0.54,0.48,Saya puas dengan dukungan kampus.,0
+S1219,3.04,0.93,26,1,1,0.49,0.37,Saya merasa terbantu dengan dosen dan materi.,0
+S1220,4.0,0.68,19,2,0,0.5,0.8,Saya merasa terbantu dengan dosen dan materi.,0
+S1221,2.07,0.9,20,1,1,0.27,0.35,Saya merasa terbantu dengan dosen dan materi.,0
+S1222,3.34,0.78,27,2,0,0.33,0.05,Diskusi kelompoknya seru dan bermanfaat.,0
+S1223,2.19,0.91,17,1,1,0.62,0.66,Saya merasa sendirian dan tidak termotivasi.,1
+S1224,2.76,0.77,27,1,0,0.9,0.2,Saya puas dengan dukungan kampus.,0
+S1225,3.54,0.67,22,5,2,0.48,0.67,Saya merasa sendirian dan tidak termotivasi.,1
+S1226,3.03,0.69,23,0,0,0.47,0.83,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1227,2.46,0.85,15,2,0,0.94,0.66,Saya puas dengan dukungan kampus.,0
+S1228,2.64,0.88,34,4,0,0.38,0.77,Diskusi kelompoknya seru dan bermanfaat.,0
+S1229,3.34,0.76,25,2,0,0.27,1.0,Saya merasa terbantu dengan dosen dan materi.,0
+S1230,2.63,0.91,19,0,1,0.43,0.74,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1231,3.11,0.68,18,5,0,0.47,0.58,Saya merasa terbantu dengan dosen dan materi.,0
+S1232,3.02,0.84,15,2,1,0.25,0.91,Saya puas dengan dukungan kampus.,0
+S1233,2.67,0.73,33,4,0,0.57,0.94,Saya kewalahan dan sulit memahami materi.,1
+S1234,4.0,0.78,22,3,0,0.79,0.94,Diskusi kelompoknya seru dan bermanfaat.,0
+S1235,3.32,0.85,24,1,0,0.34,0.38,Diskusi kelompoknya seru dan bermanfaat.,0
+S1236,1.99,0.76,33,2,0,0.62,0.16,Saya puas dengan dukungan kampus.,0
+S1237,3.09,0.81,16,5,0,0.68,0.36,Saya merasa terbantu dengan dosen dan materi.,0
+S1238,2.67,0.95,15,1,0,0.58,0.68,Saya puas dengan dukungan kampus.,0
+S1239,3.43,0.79,18,1,0,0.64,0.54,Saya merasa terbantu dengan dosen dan materi.,0
+S1240,2.6,0.93,19,1,0,0.64,0.45,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1241,2.94,0.74,22,3,1,0.44,0.64,Diskusi kelompoknya seru dan bermanfaat.,0
+S1242,3.25,0.9,15,2,1,0.9,0.13,Saya puas dengan dukungan kampus.,0
+S1243,3.43,0.99,22,1,0,0.85,0.54,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1244,2.4,0.6,21,0,0,0.84,0.78,Terlalu banyak tugas membuat stres.,1
+S1245,2.83,0.77,16,1,2,0.8,0.64,Saya puas dengan dukungan kampus.,0
+S1246,2.76,0.91,17,0,1,0.29,0.67,Saya puas dengan dukungan kampus.,0
+S1247,2.67,0.83,20,3,1,0.79,0.9,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1248,3.88,0.89,9,2,0,0.73,0.48,Saya merasa terbantu dengan dosen dan materi.,0
+S1249,3.2,0.79,19,0,1,0.29,0.34,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1250,2.37,0.86,17,1,1,0.56,0.8,Saya puas dengan dukungan kampus.,0
+S1251,3.46,0.83,9,3,1,0.66,0.79,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1252,4.0,0.97,19,2,2,0.93,0.64,Saya merasa terbantu dengan dosen dan materi.,0
+S1253,3.52,0.88,20,1,0,0.74,0.46,Diskusi kelompoknya seru dan bermanfaat.,0
+S1254,2.24,0.88,14,3,0,0.43,0.5,Diskusi kelompoknya seru dan bermanfaat.,0
+S1255,2.76,0.81,17,4,1,0.94,0.18,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1256,3.63,0.8,16,0,1,0.61,0.78,Saya merasa terbantu dengan dosen dan materi.,0
+S1257,2.65,0.81,33,1,0,0.55,0.77,Diskusi kelompoknya seru dan bermanfaat.,0
+S1258,3.22,0.89,22,1,0,0.53,0.17,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1259,3.39,0.81,26,2,0,0.28,0.72,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1260,2.54,0.88,29,2,0,0.58,0.6,Saya merasa terbantu dengan dosen dan materi.,0
+S1261,2.97,1.0,20,0,1,0.7,0.24,Saya puas dengan dukungan kampus.,0
+S1262,1.38,0.94,26,2,1,0.52,0.2,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1263,2.49,0.82,23,0,0,0.68,0.59,Saya puas dengan dukungan kampus.,0
+S1264,2.87,0.97,16,4,0,0.43,0.4,Saya puas dengan dukungan kampus.,0
+S1265,2.38,0.81,18,1,0,0.57,0.95,Saya merasa sendirian dan tidak termotivasi.,1
+S1266,3.82,0.65,13,5,0,0.66,0.74,"Ekonomi keluarga sedang berat, sulit fokus.",1
+S1267,2.28,0.75,21,1,1,0.64,0.62,Saya kewalahan dan sulit memahami materi.,1
+S1268,2.78,0.66,26,1,2,0.28,0.63,Saya merasa sendirian dan tidak termotivasi.,1
+S1269,3.07,0.81,18,0,1,0.51,0.83,Diskusi kelompoknya seru dan bermanfaat.,0
+S1270,3.72,0.85,24,1,0,0.94,0.71,Diskusi kelompoknya seru dan bermanfaat.,0
+S1271,2.28,1.0,24,2,2,0.5,0.62,Terlalu banyak tugas membuat stres.,1
+S1272,3.58,0.88,25,0,1,0.6,0.25,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1273,3.01,0.83,21,3,1,0.58,1.0,Saya puas dengan dukungan kampus.,0
+S1274,2.51,0.93,18,4,0,0.91,0.22,Diskusi kelompoknya seru dan bermanfaat.,0
+S1275,3.23,0.63,19,2,0,0.86,0.42,Diskusi kelompoknya seru dan bermanfaat.,0
+S1276,3.1,0.87,18,5,0,0.76,0.09,Saya merasa terbantu dengan dosen dan materi.,0
+S1277,2.7,0.93,16,2,0,0.41,0.63,Saya puas dengan dukungan kampus.,0
+S1278,3.03,0.7,16,3,0,0.67,0.54,Saya merasa terbantu dengan dosen dan materi.,0
+S1279,2.81,0.96,21,1,0,0.71,0.69,Saya puas dengan dukungan kampus.,0
+S1280,3.06,0.88,22,2,0,0.46,0.07,Saya puas dengan dukungan kampus.,0
+S1281,3.33,0.81,18,0,1,0.43,0.78,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1282,3.79,0.91,20,3,0,0.94,0.3,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1283,2.38,1.0,18,1,0,0.54,0.46,Saya merasa terbantu dengan dosen dan materi.,0
+S1284,4.0,0.87,21,3,2,0.92,0.73,Saya puas dengan dukungan kampus.,0
+S1285,2.02,0.87,21,3,2,0.8,0.57,Saya merasa sendirian dan tidak termotivasi.,1
+S1286,2.92,0.8,31,1,1,0.68,0.58,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1287,3.29,0.77,15,3,2,0.69,0.7,Diskusi kelompoknya seru dan bermanfaat.,0
+S1288,3.14,0.93,18,0,1,0.32,0.61,Saya merasa terbantu dengan dosen dan materi.,0
+S1289,2.69,0.76,20,1,2,0.64,0.41,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1290,2.9,0.86,17,0,0,0.88,0.46,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1291,2.75,0.8,24,2,0,0.74,0.55,Saya puas dengan dukungan kampus.,0
+S1292,2.71,0.9,17,1,0,0.63,0.28,Saya merasa terbantu dengan dosen dan materi.,0
+S1293,3.42,0.88,23,4,0,0.94,0.75,Saya puas dengan dukungan kampus.,0
+S1294,3.18,0.95,19,3,0,0.56,0.57,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1295,2.65,0.8,15,1,1,0.48,0.52,Saya merasa terbantu dengan dosen dan materi.,0
+S1296,3.45,0.82,15,1,1,0.63,0.8,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1297,3.15,0.75,23,4,1,0.75,0.47,Saya merasa terbantu dengan dosen dan materi.,0
+S1298,3.41,0.81,21,1,0,0.26,0.45,Tugasnya menantang tapi saya bisa mengikuti.,0
+S1299,3.31,0.89,32,1,1,0.66,0.38,Diskusi kelompoknya seru dan bermanfaat.,0
